@@ -24,7 +24,7 @@ Here's a quick overview of what you can do with Arabic Services:
 
 
 
-<h3 align=center><a href="">➡️ Check out the usage and detailed documentation on each feature ⬅️</a></h3>
+<h3 align=center><a href="https://github.com/Seen-Arabic/Arabic-Services-JavaScript/wiki/Features-Documentation">➡️ Check out the usage and detailed documentation on each feature ⬅️</a></h3>
 
 ## 🚀 Getting Started
 
