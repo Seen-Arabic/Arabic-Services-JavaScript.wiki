@@ -63,6 +63,6 @@ console.log(ArabicServices.wordToLetters('شجرة'));
 
 ```javascript
 const { ArabicServices } = require('arabic-services');
-console.log(ArabicServices.removeAffixes('المدرسة'));
+console.log(ArabicServices.removeArabicAffixes('المدرسة'));
 // Output: مدرس
 ```
